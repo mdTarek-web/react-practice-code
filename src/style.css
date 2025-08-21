@@ -1,0 +1,83 @@
+body{
+    background: rgb(78,75,75);
+    color: white;
+}
+button{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: limegreen;
+    color: white;
+    margin-right: 10px;
+    font-size: 2rem;
+    width:80px;
+}
+.icon{
+    font-size: 3rem;
+    margin: 5px;
+}
+
+.parent{
+    background-color: beige;
+}
+
+.valid{
+    background-color: green;
+}
+
+.invalid{
+    background-color: red;
+}
+
+.users{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+.user{
+    background-color: antiquewhite;
+    padding: 0.5rem;
+}
+
+
+nav{
+    height: 10vh;
+    background-color: #282c34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.nav-link{
+    margin: 1rem;
+    text-decoration: none;
+}
+
+.nav-link:hover{
+   background-color: orange;
+}
+
+nav .active{
+    color:yellow;
+}
+
+
+section{
+    display: grid;
+    grid-gap:1rem;
+}
+article{
+    background-color: aliceblue;
+}
+
+@media screen and (min-width: 600px){
+    section{
+        grid-template-columns: auto auto;
+    }
+}
+@media screen and (min-width: 992px){
+    section{
+        grid-template-columns: auto auto auto;
+    }
+}
